@@ -1,0 +1,27 @@
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+secrets/
+
+# Generated builds, development caches, and disposable VM artifacts
+/build/
+/out/
+/dist/
+/build-cache/
+/vm-images/
+/logs/
+*.img
+*.raw
+*.iso
+*.qcow2
+*.vmdk
+*.vdi
+__pycache__/
+*.pyc
