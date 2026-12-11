@@ -12,3 +12,5 @@ GraileOS Tide is an independent, source-built Linux operating system for x86-64 
 | Hardware | These results are from QEMU. Physical hardware compatibility is not yet verified. |
 
 This repository is intended for reviewed source, build recipes, and reproducible test instructions. Build caches, VM disks, signing keys, credentials, and private test data are excluded.
+
+[Phase 22 build source and instructions](phase22/README.md) · [Extracted ISO file subset](phase22/iso-extracted/README.md)
